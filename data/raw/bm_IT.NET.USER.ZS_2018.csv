@@ -1,0 +1,267 @@
+iso3,pays_bm,IT.NET.USER.ZS
+AFE,Africa Eastern and Southern,19.9
+AFW,Africa Western and Central,25.7
+ARB,Arab World,48.9
+CSS,Caribbean small states,64.4
+CEB,Central Europe and the Baltics,76.0
+EAR,Early-demographic dividend,33.1
+EAS,East Asia & Pacific,63.0
+EAP,East Asia & Pacific (excluding high income),59.8
+TEA,East Asia & Pacific (IDA & IBRD countries),59.8
+EMU,Euro area,82.5
+ECS,Europe & Central Asia,78.2
+ECA,Europe & Central Asia (excluding high income),65.9
+TEC,Europe & Central Asia (IDA & IBRD countries),71.8
+EUU,European Union,81.7
+FCV,"Fragility, Conflict, and Violence (FCV) situations",29.0
+HPC,Heavily indebted poor countries (HIPC),18.2
+,High income,86.1
+IBD,IBRD only,50.3
+IBT,IDA & IBRD total,43.0
+IDB,IDA blend,24.0
+IDX,IDA only,21.2
+IDA,IDA total,22.2
+LTE,Late-demographic dividend,67.7
+LCN,Latin America & Caribbean,63.5
+LAC,Latin America & Caribbean (excluding high income),62.6
+TLA,Latin America & the Caribbean (IDA & IBRD countries),63.5
+LDC,Least developed countries: UN classification,19.6
+LMY,Low & middle income,41.6
+,Low income,15.3
+,Lower middle income,25.1
+MEA,"Middle East, North Africa, Afghanistan & Pakistan",42.4
+MNA,"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",37.7
+TMN,"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",37.5
+MIC,Middle income,44.4
+NAC,North America,89.1
+,Not classified,
+OED,OECD members,82.4
+OSS,Other small states,64.5
+PSS,Pacific island small states,38.8
+PST,Post-demographic dividend,85.9
+PRE,Pre-demographic dividend,19.8
+SST,Small states,61.0
+SAS,South Asia,20.9
+TSA,South Asia (IDA & IBRD),20.9
+SSF,Sub-Saharan Africa,22.3
+SSA,Sub-Saharan Africa (excluding high income),22.3
+TSS,Sub-Saharan Africa (IDA & IBRD countries),22.3
+,Upper middle income,61.6
+WLD,World,49.7
+AFG,Afghanistan,16.79999924
+ALB,Albania,65.40000153
+DZA,Algeria,49.0384680793
+ASM,American Samoa,
+AND,Andorra,93.5
+AGO,Angola,29.0
+ATG,Antigua and Barbuda,70.81790161
+ARG,Argentina,77.7
+ARM,Armenia,68.245052261
+ABW,Aruba,
+AUS,Australia,90.0082016
+AUT,Austria,87.4791372263
+AZE,Azerbaijan,79.7999954888
+BHS,"Bahamas, The",83.0
+BHR,Bahrain,98.64467258
+BGD,Bangladesh,25.56509972
+BRB,Barbados,70.72650146
+BLR,Belarus,79.1298866919
+BEL,Belgium,88.6473429952
+BLZ,Belize,53.59360123
+BEN,Benin,19.0
+BMU,Bermuda,
+BTN,Bhutan,63.48680115
+BOL,Bolivia,44.2861422024
+BIH,Bosnia and Herzegovina,70.1201350395
+BWA,Botswana,46.12509918
+BRA,Brazil,70.4342825404
+VGB,British Virgin Islands,
+BRN,Brunei Darussalam,95.0
+BGR,Bulgaria,64.7820106912
+BFA,Burkina Faso,8.498900414
+BDI,Burundi,4.019499779
+CPV,Cabo Verde,59.5
+KHM,Cambodia,65.0
+CMR,Cameroon,29.70000076
+CAN,Canada,94.64
+CYM,Cayman Islands,
+CAF,Central African Republic,5.099999905
+TCD,Chad,6.956299782
+CHI,Channel Islands,
+CHL,Chile,84.90000153
+CHN,China,65.35839844
+COL,Colombia,64.1263768204
+COM,Comoros,
+COD,"Congo, Dem. Rep.",11.69999981
+COG,"Congo, Rep.",11.8071003
+CRI,Costa Rica,73.479728437
+CIV,Cote d'Ivoire,37.5465361301
+HRV,Croatia,75.2946259897
+CUB,Cuba,62.6789236231
+CUW,Curacao,
+CYP,Cyprus,84.4335825187
+CZE,Czechia,80.6881675434
+DNK,Denmark,97.3192043651
+DJI,Djibouti,57.06169891
+DMA,Dominica,
+DOM,Dominican Republic,74.8220483597
+ECU,Ecuador,57.5
+EGY,"Egypt, Arab Rep.",46.9243367679
+SLV,El Salvador,43.79999924
+GNQ,Equatorial Guinea,29.39999962
+ERI,Eritrea,5.293000221
+EST,Estonia,89.3570077747
+SWZ,Eswatini,39.38100052
+ETH,Ethiopia,15.88619995
+FRO,Faroe Islands,
+FJI,Fiji,58.2364006
+FIN,Finland,88.8899599986
+FRA,France,82.0431867788
+PYF,French Polynesia,
+GAB,Gabon,55.42020035
+GMB,"Gambia, The",28.30900002
+GEO,Georgia,62.7179081974
+DEU,Germany,87.0371120928
+GHA,Ghana,43.0
+GIB,Gibraltar,
+GRC,Greece,72.238373392
+GRL,Greenland,
+GRD,Grenada,61.42459869
+GUM,Guam,
+GTM,Guatemala,41.5
+GIN,Guinea,21.8300230431
+GNB,Guinea-Bissau,15.69999981
+GUY,Guyana,48.59889984
+HTI,Haiti,32.4736271301
+HND,Honduras,36.0400608231
+HKG,"Hong Kong SAR, China",90.5073953294
+HUN,Hungary,76.0743606365
+ISL,Iceland,99.0109539917
+IND,India,20.0813000379
+IDN,Indonesia,39.9046386386
+IRN,"Iran, Islamic Rep.",70.2005650008
+IRQ,Iraq,33.92810059
+IRL,Ireland,87.0001401149
+IMN,Isle of Man,
+ISR,Israel,83.7331569615
+ITA,Italy,74.3871829235
+JAM,Jamaica,68.2145170876
+JPN,Japan,88.7463508902
+JOR,Jordan,65.2
+KAZ,Kazakhstan,78.9039190579
+KEN,Kenya,19.5
+KIR,Kiribati,32.9864006
+PRK,"Korea, Dem. People's Rep.",
+KOR,"Korea, Rep.",96.0228595798
+XKX,Kosovo,89.4430319735
+KWT,Kuwait,99.5988495908
+KGZ,Kyrgyz Republic,62.8
+LAO,Lao PDR,36.27130127
+LVA,Latvia,83.5771748631
+LBN,Lebanon,80.90000153
+LSO,Lesotho,40.79999924
+LBR,Liberia,17.27770042
+LBY,Libya,47.5
+LIE,Liechtenstein,
+LTU,Lithuania,79.7225827681
+LUX,Luxembourg,97.0612987058
+MAC,"Macao SAR, China",83.7940896092
+MDG,Madagascar,7.747799873
+MWI,Malawi,8.798299789
+MYS,Malaysia,81.2010486181
+MDV,Maldives,70.93689728
+MLI,Mali,21.39999962
+MLT,Malta,81.6580442928
+MHL,Marshall Islands,43.88249969
+MRT,Mauritania,22.96699905
+MUS,Mauritius,58.5961697043
+MEX,Mexico,56.6595667981
+FSM,"Micronesia, Fed. Sts.",36.61460114
+MDA,Moldova,72.54239655
+MCO,Monaco,
+MNG,Mongolia,47.1300018849
+MNE,Montenegro,71.5171004875
+MAR,Morocco,64.8038651924
+MOZ,Mozambique,10.89999962
+MMR,Myanmar,29.37899971
+NAM,Namibia,42.8207016
+NRU,Naoero,
+NPL,Nepal,28.60000038
+NLD,Netherlands,91.8918918919
+NCL,New Caledonia,
+NZL,New Zealand,89.0
+NIC,Nicaragua,33.9129982
+NER,Niger,10.74180031
+NGA,Nigeria,27.74370003
+MKD,North Macedonia,79.1677551851
+MNP,Northern Mariana Islands,
+NOR,Norway,96.4916579887
+OMN,Oman,85.5
+PAK,Pakistan,15.34000015
+PLW,Palau,
+PAN,Panama,61.8055313202
+PNG,Papua New Guinea,12.35789967
+PRY,Paraguay,64.9935430236
+PER,Peru,55.0543342443
+PHL,Philippines,44.09999847
+POL,Poland,77.541734535
+PRT,Portugal,74.6609681488
+PRI,Puerto Rico (US),70.8563997424
+QAT,Qatar,99.6528491261
+ROU,Romania,70.6812779273
+RUS,Russian Federation,80.8647218727
+RWA,Rwanda,19.16659927
+WSM,Samoa,
+SMR,San Marino,
+STP,Sao Tome and Principe,37.99380112
+SAU,Saudi Arabia,93.310001848
+SEN,Senegal,35.29999924
+SRB,Serbia,73.3607091546
+SYC,Seychelles,69.23660278
+SLE,Sierra Leone,14.42230034
+SGP,Singapore,88.1656360313
+SXM,Sint Maarten (Dutch part),
+SVK,Slovak Republic,80.4489224826
+SVN,Slovenia,79.7499765957
+SLB,Solomon Islands,20.8593998
+SOM,"Somalia, Fed. Rep.",
+ZAF,South Africa,62.40000153
+SSD,South Sudan,4.800000191
+ESP,Spain,86.1072355257
+LKA,Sri Lanka,28.33620071
+KNA,St. Kitts and Nevis,68.60479736
+LCA,St. Lucia,60.11259842
+MAF,St. Martin (French part),
+VCT,St. Vincent and the Grenadines,56.0
+SDN,Sudan,
+SUR,Suriname,55.10210037
+SWE,Sweden,89.2469631588
+CHE,Switzerland,91.80000305
+SYR,Syrian Arab Republic,33.77000046
+TJK,Tajikistan,32.59999847
+TZA,Tanzania,15.49069977
+THA,Thailand,56.8174809301
+TLS,Timor-Leste,27.60000038
+TGO,Togo,15.5
+TON,Tonga,48.80789948
+TTO,Trinidad and Tobago,72.76029968
+TUN,Tunisia,64.1908102327
+TUR,Turkiye,71.0427608434
+TKM,Turkmenistan,
+TCA,Turks and Caicos Islands,
+TUV,Tuvalu,
+UGA,Uganda,9.326299667
+UKR,Ukraine,62.5531553934
+ARE,United Arab Emirates,98.4500017817
+GBR,United Kingdom,90.6920089888
+USA,United States,88.4989031652
+URY,Uruguay,80.7268428796
+UZB,Uzbekistan,55.2000006733
+VUT,Vanuatu,
+VEN,"Venezuela, RB",
+VNM,Viet Nam,69.8479286838
+VIR,Virgin Islands (U.S.),
+PSE,West Bank and Gaza,64.3999937114
+YEM,"Yemen, Rep.",
+ZMB,Zambia,14.299997095
+ZWE,Zimbabwe,25.0
