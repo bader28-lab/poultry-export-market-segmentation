@@ -2,13 +2,13 @@
 
 **Where should a French organic chicken company export without losing money?** A market study in Python: 164 countries grouped with PCA, hierarchical clustering and k-means, then filtered down to five markets with business thresholds that are stress tested.
 
-[![Presentation preview](images/01_title.png)](https://bader28-lab.github.io/poultry-export-market-segmentation/)
+[![Presentation preview](images/01_title.png)](https://bader.page/poultry-export-market-segmentation/)
 
 | You have | Start here | What you will find |
 |---|---|---|
 | **2 minutes** | [Key results](#key-results) | The answer, and how solid it is |
-| **5 minutes** | [Interactive presentation](https://bader28-lab.github.io/poultry-export-market-segmentation/) | 23 slides for a non technical board (arrow keys to move) |
-| **More, and you code** | [Notebook 1: data preparation](https://bader28-lab.github.io/poultry-export-market-segmentation/web/notebook-1.html) · [Notebook 2: clustering](https://bader28-lab.github.io/poultry-export-market-segmentation/web/notebook-2.html) | Full method, with interactive charts, a table of contents and a button to hide the code |
+| **5 minutes** | [Interactive presentation](https://bader.page/poultry-export-market-segmentation/) | 23 slides for a non technical board (arrow keys to move) |
+| **More, and you code** | [Notebook 1: data preparation](https://bader.page/poultry-export-market-segmentation/web/notebook-1.html) · [Notebook 2: clustering](https://bader.page/poultry-export-market-segmentation/web/notebook-2.html) | Full method, with interactive charts, a table of contents and a button to hide the code |
 
 Project 11 of the OpenClassrooms Data Analyst program · Deliverables (notebooks, presentation) are in French.
 
@@ -107,7 +107,7 @@ I chose the thresholds myself, so I tried to break the result:
 └── requirements.txt
 ```
 
-GitHub does not display the interactive charts of the notebooks: read them in their [web version](https://bader28-lab.github.io/poultry-export-market-segmentation/web/notebook-2.html).
+GitHub does not display the interactive charts of the notebooks: read them in their [web version](https://bader.page/poultry-export-market-segmentation/web/notebook-2.html).
 
 ## How to reproduce
 
@@ -136,4 +136,4 @@ Country level public statistics only: no personal data at any step.
 
 ## Author
 
-**Bader B.**, Data Analyst in training at OpenClassrooms
+**Bader B.**, Data Analyst in training at OpenClassrooms · [bader.page](https://bader.page) · [LinkedIn](https://www.linkedin.com/in/bader-b-2340a13b6/)
