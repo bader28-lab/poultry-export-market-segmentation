@@ -2,13 +2,9 @@
 
 **Where should a French organic chicken company export without losing money?** A market study in Python: 164 countries grouped with PCA, hierarchical clustering and k-means, then filtered down to five markets with business thresholds that are stress tested.
 
-[![Presentation preview](images/01_title.png)](https://bader.page/poultry-export-market-segmentation/)
+### Open online: [Presentation](https://bader.page/poultry-export-market-segmentation/) &nbsp;·&nbsp; [Notebook 1: data preparation](https://bader.page/poultry-export-market-segmentation/web/notebook-1.html) &nbsp;·&nbsp; [Notebook 2: clustering](https://bader.page/poultry-export-market-segmentation/web/notebook-2.html)
 
-| You have | Start here | What you will find |
-|---|---|---|
-| **2 minutes** | [Key results](#key-results) | The answer, and how solid it is |
-| **5 minutes** | [Interactive presentation](https://bader.page/poultry-export-market-segmentation/) | 23 slides for a non technical board (arrow keys to move) |
-| **More, and you code** | [Notebook 1: data preparation](https://bader.page/poultry-export-market-segmentation/web/notebook-1.html) · [Notebook 2: clustering](https://bader.page/poultry-export-market-segmentation/web/notebook-2.html) | Full method, with interactive charts, a table of contents and a button to hide the code |
+[![Presentation preview](images/01_title.png)](https://bader.page/poultry-export-market-segmentation/)
 
 Project 11 of the OpenClassrooms Data Analyst program · Deliverables (notebooks, presentation) are in French.
 
