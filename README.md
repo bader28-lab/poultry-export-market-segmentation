@@ -4,7 +4,11 @@
 
 [![Presentation preview](images/01_title.png)](https://bader28-lab.github.io/poultry-export-market-segmentation/)
 
-**[View the interactive presentation](https://bader28-lab.github.io/poultry-export-market-segmentation/)** · **[Notebook 1 on nbviewer](https://nbviewer.org/github/bader28-lab/poultry-export-market-segmentation/blob/main/notebooks/1_data_preparation_2017.ipynb)** · **[Notebook 2 on nbviewer](https://nbviewer.org/github/bader28-lab/poultry-export-market-segmentation/blob/main/notebooks/2_clustering_2017.ipynb)**
+| You have | Start here | What you will find |
+|---|---|---|
+| **2 minutes** | [Key results](#key-results) | The answer, and how solid it is |
+| **5 minutes** | [Interactive presentation](https://bader28-lab.github.io/poultry-export-market-segmentation/) | 23 slides for a non technical board (arrow keys to move) |
+| **More, and you code** | [Notebook 1: data preparation](https://bader28-lab.github.io/poultry-export-market-segmentation/web/notebook-1.html) · [Notebook 2: clustering](https://bader28-lab.github.io/poultry-export-market-segmentation/web/notebook-2.html) | Full method, with interactive charts, a table of contents and a button to hide the code |
 
 Project 11 of the OpenClassrooms Data Analyst program · Deliverables (notebooks, presentation) are in French.
 
@@ -97,11 +101,13 @@ I chose the thresholds myself, so I tried to break the result:
 │   ├── raw/                            Source files
 │   ├── processed/pays_2017.csv         164 countries × 8 variables
 │   └── README.md                       Sources and column definitions
+├── web/                                Web version of the notebooks
+├── scripts/build_html.py               Builds the web version
 ├── images/                             Slides of the presentation
 └── requirements.txt
 ```
 
-The notebooks are heavy because of their interactive charts: use the nbviewer links above if GitHub does not display them.
+GitHub does not display the interactive charts of the notebooks: read them in their [web version](https://bader28-lab.github.io/poultry-export-market-segmentation/web/notebook-2.html).
 
 ## How to reproduce
 
