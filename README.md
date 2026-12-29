@@ -89,7 +89,8 @@ I chose the thresholds myself, so I tried to break the result:
 ## Repository structure
 
 ```
-├── index.html                          Interactive presentation, served by GitHub Pages
+├── index.html                          Presentation page (menu and slides), served by GitHub Pages
+├── slides.html                         The slides
 ├── notebooks/
 │   ├── 1_data_preparation_2017.ipynb   Audit, cleaning, joins, choice of variables
 │   └── 2_clustering_2017.ipynb         PCA, clustering, selection, robustness tests
